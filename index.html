@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Serpientes y Escaleras</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="contenedor">
+    <!-- Tablero -->
+    <div id="tablero"></div>
+
+    <!-- Panel lateral -->
+    <div class="panel-dado">
+      <!-- Botón del dado (empieza deshabilitado) -->
+      <button id="dado" disabled>🎲 Tirar dado</button>
+      <div id="resultado"></div>
+
+      <!-- Configuración de jugadores -->
+      <div class="panel-config">
+        <label for="numJugadores">Número de jugadores:</label>
+        <select id="numJugadores">
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4" selected>4</option>
+        </select>
+
+        <!-- Aquí se generarán dinámicamente los inputs de nombre y color -->
+        <div id="configJugadores"></div>
+
+        <!-- Botón para iniciar partida -->
+        <button id="iniciar">🚀 Iniciar partida</button>
+
+        <!-- Botón para nueva partida -->
+        <button id="nuevaPartida">🔄 Nueva partida</button>
+      </div>
+
+      <!-- Panel marcador -->
+      <div id="marcador">
+        <h3>Marcador</h3>
+        <ul id="listaMarcador">
+          <!-- Se llenará dinámicamente según el número de jugadores -->
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script externo -->
+  <script src="script.js"></script>
+</body>
+</html>
