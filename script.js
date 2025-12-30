@@ -9,8 +9,8 @@ const nuevaPartidaBtn = document.getElementById("nuevaPartida");
 
 // Casillas especiales
 const especiales = {
-  3: 13, 5: 15, 20: 30, 28: 38, 36: 44, 45: 67, 52: 72, 61: 79, 71: 91,
-  11: 2, 17: 4, 27: 1, 35: 14, 49: 30, 56: 37, 62: 19, 73: 53, 84: 63, 97: 78
+  3: 13, 5: 15, 20: 30, 28: 38, 36: 46, 45: 55, 52: 62, 61: 71, 71: 81,
+  11: 1, 17: 7, 27: 17, 35: 25, 49: 39, 56: 46, 62: 52, 73: 63, 84: 74, 97: 87
 };
 
 // Crear tablero con imágenes
